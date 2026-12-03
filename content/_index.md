@@ -22,6 +22,8 @@ For an introduction to our lab, please see the [Lab Report](https://www.jstage.j
 - [Preprint] T. Murakami, K. Sasaki, S. Oda, K. Okada, and Y. Matsunaga "[Transfer learning from computed stability data for nanobody melting-temperature prediction](https://www.biorxiv.org/content/10.64898/2026.07.30.741744v1)"
 
 
+- [Event] December 2, 2026: Master's 1st year students Enomoto-san and Yudai Homma-san presented at the master's 1st year interim presentation<br>[イベント] 2026年12月2日 修士1年生の榎本さんと本間(雄大)さんが修士1年中間発表会で発表しました
+
 - [Invited Talk] Matsunaga gave a talk titled "Autonomous and Reproducible Molecular Dynamics Workflows with AI Agents" at the Korea–Japan Satellite Workshop on Biophysics: Intersection of Experiment, Computation, and AI (Post-ICBBS 2026) held at the Korea Institute for Advanced Study (KIAS), Seoul, on November 28, 2026<br>[招待講演] 2026年11月28日に韓国高等科学院(KIAS、ソウル)で開催された Korea–Japan Satellite Workshop on Biophysics: Intersection of Experiment, Computation, and AI (Post-ICBBS 2026) で松永がタイトル "Autonomous and Reproducible Molecular Dynamics Workflows with AI Agents" で講演しました
 
 - [Conference Presentation] Doctoral student Kawai-san presented a poster "AFM-Fold: Rapid Reconstruction of Protein Conformations from AFM Images" at ICBBS 2026 held at BEXCO, Busan, Korea (November 26, 2026), and at the Post-ICBBS 2026 satellite workshop held at KIAS, Seoul (November 28, 2026)<br>[学会発表] 博士課程の川合さんが、韓国・釜山のBEXCOで開催された ICBBS 2026(11月26日)と、ソウルの韓国高等科学院(KIAS)で開催されたサテライト研究会 Post-ICBBS 2026(11月28日)で、ポスター発表 "AFM-Fold: Rapid Reconstruction of Protein Conformations from AFM Images" を行いました
